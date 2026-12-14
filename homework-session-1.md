@@ -3,7 +3,7 @@
 **Vlad** · Customer support, iGaming
 
 - [Option A: job posts](#option-a-what-pm-job-posts-ask-for)
-- [Option B: support stories](#option-b-support-stories) (2 of 3)
+- [Option B: support stories](#option-b-support-stories)
 
 ## Option A: what PM job posts ask for
 
@@ -50,3 +50,14 @@
 **Action:** I proposed showing it on the card, for example: "125 spins at €0.10 each, total €12.50, valid on [named games], expires [date], wagering [x]x."
 
 **Result:** Fewer "what are my spins worth?" questions and fewer complaints. I do not have exact figures.
+
+### 3. No bonuses or cashback during a pending withdrawal
+
+**Problem:** Players with an active withdrawal cannot get loyalty bonuses or cashback. Without a clear reason, they may think we are simply refusing to help, which can lead to frustration, complaints, aggressive reactions or account closure requests. I have seen VIP managers explain this rule to players directly.
+
+**Action:** I propose one of two changes:
+
+- **Safer first step:** support agents give a clear explanation, for example: "We can't add loyalty bonuses or cashback while a withdrawal is pending."
+- **Alternative, needs a compliance check:** allow bonuses and cashback during withdrawals. The risk is that players cancel the withdrawal and gamble the money.
+
+**Result:** Not implemented or measured yet. Success would mean fewer complaints and account closure requests about this.
