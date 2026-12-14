@@ -2,9 +2,6 @@
 
 **Vlad** · Customer support, iGaming
 
-**Target:** Product Manager, maybe Product Owner later
-**Background:** QA, BA, UI/UX, Agile methodology, AI, SQL
-
 - [Option A: job posts](#option-a-what-pm-job-posts-ask-for)
 - [Option B: product story](#story-1-sports-bonus-not-credited-automatically) (1 of 3)
 
@@ -83,3 +80,17 @@ Target, for illustration only: failure rate from about 10% to under 1%. The real
 - Which bonus or bonuses are affected?
 - Is the 10% a share of players or of deposits?
 - When did it start?
+
+## Product manager, product owner or product analyst?
+
+| Role | Usually focuses on | Works mostly with |
+|---|---|---|
+| Product manager | Which problem to solve, why, and whether it worked | Users, business stakeholders, designers, engineers, analysts |
+| Product owner | The backlog and priorities for the delivery team | Engineers, QA, designers, stakeholders |
+| Product analyst | Analysing product data to support decisions | Product managers, engineers, data team |
+
+**My choice: product manager.** My company has product managers, so this is the path I am choosing. In the future I might move into product owner, which as I understand it has more responsibility.
+
+**Product analyst:** the work centres on analysing data, and I do not feel confident in that yet.
+
+**For job posts:** I target junior and associate product manager roles, and read each post's duties, because companies use these titles differently.
