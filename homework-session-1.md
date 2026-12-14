@@ -1,4 +1,4 @@
-# Session 2 homework
+# Session 1 homework
 
 **Vlad** · Customer support, iGaming
 
