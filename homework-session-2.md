@@ -3,7 +3,7 @@
 **Vlad** · Customer support, iGaming
 
 **Target:** Product Manager, maybe Product Owner later
-**Background I list:** QA, BA, UI/UX, Agile methodology, AI, SQL
+**Background:** QA, BA, UI/UX, Agile methodology, AI, SQL
 
 - [Option A: job posts](#option-a-what-pm-job-posts-ask-for)
 - [Option B: product story](#story-1-sports-bonus-not-credited-automatically) (1 of 3)
@@ -27,16 +27,16 @@
 
 ### Requirements that repeat
 
-| Requirement | Posts | Count | On my list? |
+| Requirement | Posts | Count | In my background? |
 |---|---|---|---|
-| Working across teams and stakeholders | 1-8 | 8/8 | Not listed |
+| Working across teams and stakeholders | 1-8 | 8/8 | Not in the list above |
 | Previous product or related experience | 1-3, 5-8 | 7/8 | No PM title yet |
 | Metrics and analytics | 1, 4-8 | 6/8 | Partly: SQL |
 | Development process, delivery, Agile | 1-3, 5-7 | 6/8 | Yes: Agile, QA |
 | iGaming experience required | 2-5, 8 | 5/8 | Yes: customer support |
-| English level stated | 2-5, 8 | 5/8 | Not listed |
+| English level stated | 2-5, 8 | 5/8 | Not in the list above |
 | Writing requirements and documentation | 1, 3, 7 | 3/8 | Yes: BA |
-| Testing product hypotheses | 1, 2, 5 | 3/8 | Not listed |
+| Testing product hypotheses | 1, 2, 5 | 3/8 | Not in the list above |
 | UX/UI knowledge | 1, 5 | 2/8 | Yes: UI/UX |
 | AI tools | 6 | 1/8 | Yes: AI |
 | SQL named explicitly | none | 0/8 | Yes: SQL |
