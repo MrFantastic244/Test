@@ -36,15 +36,6 @@
 | AI | Hands-on AI tools |
 | SQL | Not named |
 
-All six are in my background.
-
-### What this means
-
-- **Biggest gap: product experience.** Only post 1 (and the intern track in post 6, now closed) is open to someone without years in the role.
-- **Strongest edge: iGaming knowledge**, if support work is shown as product evidence, not only as tickets handled.
-- **Learn first:** product metrics (GGR, NGR, retention, conversion, ARPU, LTV), then problem, hypothesis, expected result.
-- **SQL and AI help but will not get me hired alone.**
-
 Still to do with Diego: compare these gaps with the Playtech and FanDuel posts.
 
 ## Option B: product story
