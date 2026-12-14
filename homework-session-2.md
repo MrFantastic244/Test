@@ -27,11 +27,16 @@
 
 ### Requirements that repeat
 
-| Requirement | Count | In my background? |
+| Requirement | Count | What the posts say |
 |---|---|---|
-| UX/UI knowledge | 2/8 | Yes: UI/UX |
-| AI tools | 1/8 | Yes: AI |
-| SQL named explicitly | 0/8 | Yes: SQL |
+| Agile / development process | 6/8 | Delivery or development process; Agile named in 1 |
+| BA / writing requirements | 3/8 | Requirements and documentation; one post accepts BA experience |
+| QA / testing | 3/8 | Working with QA, QA workflows or acceptance testing |
+| UI/UX | 2/8 | UX/UI principles |
+| AI | 1/8 | Hands-on AI tools |
+| SQL | 0/8 | Not named |
+
+All six are in my background.
 
 ### What this means
 
