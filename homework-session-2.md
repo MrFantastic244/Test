@@ -29,8 +29,8 @@
 
 | Requirement | What the posts say |
 |---|---|
-| Agile / development process | Delivery or development process; Agile named in 1 |
-| BA / writing requirements | Requirements and documentation; one post accepts BA experience |
+| Agile | Agile named in 1 post |
+| BA | One post accepts BA experience |
 | QA / testing | Working with QA, QA workflows or acceptance testing |
 | UI/UX | UX/UI principles |
 | AI | Hands-on AI tools |
