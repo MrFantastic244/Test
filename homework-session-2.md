@@ -27,19 +27,11 @@
 
 ### Requirements that repeat
 
-| Requirement | Posts | Count | In my background? |
-|---|---|---|---|
-| Working across teams and stakeholders | 1-8 | 8/8 | Not in the list above |
-| Previous product or related experience | 1-3, 5-8 | 7/8 | No PM title yet |
-| Metrics and analytics | 1, 4-8 | 6/8 | Partly: SQL |
-| Development process, delivery, Agile | 1-3, 5-7 | 6/8 | Yes: Agile, QA |
-| iGaming experience required | 2-5, 8 | 5/8 | Yes: customer support |
-| English level stated | 2-5, 8 | 5/8 | Not in the list above |
-| Writing requirements and documentation | 1, 3, 7 | 3/8 | Yes: BA |
-| Testing product hypotheses | 1, 2, 5 | 3/8 | Not in the list above |
-| UX/UI knowledge | 1, 5 | 2/8 | Yes: UI/UX |
-| AI tools | 6 | 1/8 | Yes: AI |
-| SQL named explicitly | none | 0/8 | Yes: SQL |
+| Requirement | Count | In my background? |
+|---|---|---|
+| UX/UI knowledge | 2/8 | Yes: UI/UX |
+| AI tools | 1/8 | Yes: AI |
+| SQL named explicitly | 0/8 | Yes: SQL |
 
 ### What this means
 
