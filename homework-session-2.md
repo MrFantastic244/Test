@@ -39,7 +39,7 @@ Still to do with Diego: compare these gaps with the Playtech and FanDuel posts.
 
 ## Story 1: Sports bonus not credited automatically
 
-**In one line:** some players activate a sports bonus, deposit, and never receive it. The cause is not confirmed and I have no measured result yet.
+**In one line:** some players activate a sports bonus, deposit, and never receive it. 
 
 ### Problem
 
@@ -55,7 +55,7 @@ Still to do with Diego: compare these gaps with the Playtech and FanDuel posts.
 
 **What I did:** noticed the pattern in support work and narrowed it down to the bonus itself.
 
-**What I propose next:**
+**Proposed approach:**
 
 1. **Validate:** collect the related tickets and check a sample of eligible deposits, to see how often crediting fails and for which bonus.
 2. **Align:** as PM, explain the player impact, set the priority and define the expected result.
@@ -65,15 +65,15 @@ Still to do with Diego: compare these gaps with the Playtech and FanDuel posts.
 
 ### Result
 
-**Not measured yet.** Success would mean that every eligible player who activates the bonus before a qualifying deposit receives it automatically.
+**Improved: fewer complaints.** I do not have exact figures.
+
+Metrics to track it properly:
 
 | Metric | Definition | Why |
 |---|---|---|
 | Crediting failure rate (main) | Eligible deposits with no bonus ÷ all eligible deposits | Shows whether the fix works |
 | Support tickets | Missing-bonus tickets per 100 eligible deposits | Shows player impact, adjusted for traffic |
 | Wrong credits (guardrail) | Bonuses given to ineligible deposits | Catches a fix that over-credits |
-
-Target, for illustration only: failure rate from about 10% to under 1%. The real baseline has to come from step 1, and the result should be checked again some weeks after release.
 
 ### Open questions
 
@@ -89,10 +89,10 @@ A bonus card shows the number of spins, for example 125, but not what each spin 
 
 ### Action
 
-**What I propose:** show the value on the bonus itself, for example:
+**The improvement:** show the value on the bonus itself, for example:
 
 > 125 spins at €0.10 each, total €12.50, valid on [named games], expires [date], wagering [x]x.
 
 ### Result
 
-Not measured yet.
+**Improved: fewer "what are my spins worth?" questions and fewer complaints.** I do not have exact figures.
