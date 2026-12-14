@@ -27,14 +27,14 @@
 
 ### Requirements that repeat
 
-| Requirement | Count | What the posts say |
-|---|---|---|
-| Agile / development process | 6/8 | Delivery or development process; Agile named in 1 |
-| BA / writing requirements | 3/8 | Requirements and documentation; one post accepts BA experience |
-| QA / testing | 3/8 | Working with QA, QA workflows or acceptance testing |
-| UI/UX | 2/8 | UX/UI principles |
-| AI | 1/8 | Hands-on AI tools |
-| SQL | 0/8 | Not named |
+| Requirement | What the posts say |
+|---|---|
+| Agile / development process | Delivery or development process; Agile named in 1 |
+| BA / writing requirements | Requirements and documentation; one post accepts BA experience |
+| QA / testing | Working with QA, QA workflows or acceptance testing |
+| UI/UX | UX/UI principles |
+| AI | Hands-on AI tools |
+| SQL | Not named |
 
 All six are in my background.
 
