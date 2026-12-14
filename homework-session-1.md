@@ -60,4 +60,4 @@
 1. Add bonuses and cashback during a pending withdrawal (needs a compliance check, because players might cancel the withdrawal and gamble the money).
 2. Customer support agents tell players clearly that we cannot add a bonus or cashback during a withdrawal. I have seen VIP managers explain this directly.
 
-**Result:** Not implemented or measured yet. Success would mean fewer complaints and account closure requests about this.
+**Result:** Not implemented yet. It may reduce complaints and account closure requests.
