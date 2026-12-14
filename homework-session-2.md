@@ -39,7 +39,7 @@ Still to do with Diego: compare these gaps with the Playtech and FanDuel posts.
 
 ## Story 1: Sports bonus not credited automatically
 
-**In one line:** some players activate a sports bonus, deposit, and never receive it. 
+**In one line:** some players activate a sports bonus, deposit, and never receive it. This has since improved, with fewer complaints.
 
 ### Problem
 
