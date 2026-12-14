@@ -3,7 +3,7 @@
 **Vlad** · Customer support, iGaming
 
 - [Option A: job posts](#option-a-what-pm-job-posts-ask-for)
-- [Option B: product story](#story-1-sports-bonus-not-credited-automatically) (2 of 3)
+- [Option B: support stories](#option-b-support-stories) (2 of 3)
 
 ## Option A: what PM job posts ask for
 
@@ -33,66 +33,20 @@
 | AI | Hands-on AI tools |
 | SQL | Not named |
 
-Still to do with Diego: compare these gaps with the Playtech and FanDuel posts.
+## Option B: support stories
 
-## Option B: product story
+### 1. Sports bonus not credited automatically
 
-## Story 1: Sports bonus not credited automatically
+**Problem:** Some players activated a sports bonus and deposited, but the bonus was not added. By my estimate, about 10% of players were affected.
 
-**In one line:** some players activate a sports bonus, deposit, and never receive it. This has since improved, with fewer complaints.
+**Action:** I noticed the pattern in support work and narrowed it down to the bonus itself, not the payment method or a missed activation step.
 
-### Problem
+**Result:** The situation has improved, with fewer complaints. I do not have exact figures.
 
-- A player activates a sports bonus and then deposits, but the bonus is not added.
-- They may spend the deposit before noticing, and then complain.
-- From my initial observations, about **10% of players** are affected. I have not yet verified this against data.
-- It seems tied to the bonus itself, not to a payment method or a missed activation step.
-- I know of no previously recorded technical fault between the deposit and bonus systems.
+### 2. Bonus cards did not show the value of each spin
 
-**Hypothesis:** the configuration or automatic crediting of a specific sports bonus is wrong.
+**Problem:** A card showed the number of spins, but not what each spin was worth, so players could not tell what they had received.
 
-### Action
+**Action:** I proposed showing it on the card, for example: "125 spins at €0.10 each, total €12.50, valid on [named games], expires [date], wagering [x]x."
 
-**What I did:** noticed the pattern in support work and narrowed it down to the bonus itself.
-
-**Proposed approach:**
-
-1. **Validate:** collect the related tickets and check a sample of eligible deposits, to see how often crediting fails and for which bonus.
-2. **Align:** as PM, explain the player impact, set the priority and define the expected result.
-3. **Build:** developers trace the crediting process and fix the cause.
-4. **Test:** QA checks bonus configurations and deposit scenarios.
-5. **Communicate:** a designer reviews whether players need a clearer bonus status or notification.
-
-### Result
-
-**Improved: fewer complaints.** I do not have exact figures.
-
-Metrics to track it properly:
-
-| Metric | Definition | Why |
-|---|---|---|
-| Crediting failure rate (main) | Eligible deposits with no bonus ÷ all eligible deposits | Shows whether the fix works |
-| Support tickets | Missing-bonus tickets per 100 eligible deposits | Shows player impact, adjusted for traffic |
-| Wrong credits (guardrail) | Bonuses given to ineligible deposits | Catches a fix that over-credits |
-
-### Open questions
-
-- Which bonus or bonuses are affected?
-- Is the 10% a share of players or of deposits?
-- When did it start?
-
-## Story 2: Bonus cards do not show the value of each spin
-
-### Problem
-
-A bonus card shows the number of spins, for example 125, but not what each spin is worth. Players cannot tell what they received or whether it is working.
-
-### Action
-
-**The improvement:** show the value on the bonus itself, for example:
-
-> 125 spins at €0.10 each, total €12.50, valid on [named games], expires [date], wagering [x]x.
-
-### Result
-
-**Improved: fewer "what are my spins worth?" questions and fewer complaints.** I do not have exact figures.
+**Result:** Fewer "what are my spins worth?" questions and fewer complaints. I do not have exact figures.
