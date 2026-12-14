@@ -14,16 +14,16 @@
 
 ### The posts
 
-| # | Company and role | Experience asked | Status |
-|---|---|---|---|
-| 1 | [King Group, Junior PM](https://freehire.me/jobs/junoir-product-manager-king-group-oe7mpkns) (office-based) | 6+ months as junior PM, BA, project manager or similar | Open when last captured, 29 Oct |
-| 2 | [Infingame, PM](https://himalayas.app/companies/infingame/jobs/product-manager) | 5+ years PM | Apply before 5 Feb 2027 |
-| 3 | [Growe Talents, PM](https://himalayas.app/companies/growe-talents/jobs/product-manager-igaming) | 2+ years, plus iGaming | Deadline passed 12 Dec |
-| 4 | [Happify Code, PM](https://djinni.co/jobs/857459-product-manager-igaming/) | 2+ years analytics, 1+ iGaming | Closed |
-| 5 | [Softsich, PM](https://djinni.co/jobs/724025-igaming-product-manager/) | 3+ years PM, 2+ in iGaming | Closed |
-| 6 | [Betsson, PM / Associate PM / Intern](https://freehire.me/jobs/product-manager-associate-pm-sportsbook-games-racing-mobile-application-ai-automation-product-management-intern-betss-wlkuqote) | 2+ years (PM, APM); none stated for intern | Closed 11 Dec |
-| 7 | [Hard Rock Digital, Associate PM](https://himalayas.app/companies/hard-rock-digital/jobs/associate-product-manager-associate-game-producer-casino-games) | 3+ years | Deadline passed 24 Nov |
-| 8 | [Gioventi, Casino PM](https://djinni.co/jobs/841750-product-manager/) | Post says both 2+ and 4+ years | No closing notice, updated 7 Dec |
+| # | Company and role | Experience asked |
+|---|---|---|
+| 1 | [King Group, Junior PM](https://freehire.me/jobs/junoir-product-manager-king-group-oe7mpkns) (office-based) | 6+ months as junior PM, BA, project manager or similar |
+| 2 | [Infingame, PM](https://himalayas.app/companies/infingame/jobs/product-manager) | 5+ years PM |
+| 3 | [Growe Talents, PM](https://himalayas.app/companies/growe-talents/jobs/product-manager-igaming) | 2+ years, plus iGaming |
+| 4 | [Happify Code, PM](https://djinni.co/jobs/857459-product-manager-igaming/) | 2+ years analytics, 1+ iGaming |
+| 5 | [Softsich, PM](https://djinni.co/jobs/724025-igaming-product-manager/) | 3+ years PM, 2+ in iGaming |
+| 6 | [Betsson, PM / Associate PM / Intern](https://freehire.me/jobs/product-manager-associate-pm-sportsbook-games-racing-mobile-application-ai-automation-product-management-intern-betss-wlkuqote) | 2+ years (PM, APM); none stated for intern |
+| 7 | [Hard Rock Digital, Associate PM](https://himalayas.app/companies/hard-rock-digital/jobs/associate-product-manager-associate-game-producer-casino-games) | 3+ years |
+| 8 | [Gioventi, Casino PM](https://djinni.co/jobs/841750-product-manager/) | Post says both 2+ and 4+ years |
 
 ### Requirements that repeat
 
