@@ -92,15 +92,3 @@ Target, for illustration only: failure rate from about 10% to under 1%. The real
 **Product analyst:** the work centres on analysing data, and I do not feel confident in that yet.
 
 **For job posts:** I target junior and associate product manager roles, and read each post's duties, because companies use these titles differently.
-
-## 7 main requirements for product managers
-
-1. **Communication:** explaining goals and requirements to different teams.
-2. **Data and metrics:** measuring results and finding causes behind the numbers.
-3. **User research and UX:** understanding users' problems and needs.
-4. **Strategy and prioritisation:** choosing what to build and where to spend limited time and money.
-5. **Collaboration and influence:** aligning people without formal authority.
-6. **Technical understanding and Agile:** knowing how the team builds, and testing ideas in short cycles.
-7. **Problem solving:** thinking critically and handling the unexpected.
-
-Summarised from [Coursera](https://www.coursera.org/articles/product-manager-skills) and [Aha!](https://www.aha.io/roadmapping/guide/product-management/what-skills-are-required-to-be-a-product-manager). There is no official list of seven.
