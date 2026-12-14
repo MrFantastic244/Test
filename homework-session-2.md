@@ -83,11 +83,9 @@ Target, for illustration only: failure rate from about 10% to under 1%. The real
 
 ## Product manager, product owner or product analyst?
 
-| Role | Usually focuses on | Works mostly with |
-|---|---|---|
-| Product manager | Which problem to solve, why, and whether it worked | Users, business stakeholders, designers, engineers, analysts |
-| Product owner | The backlog and priorities for the delivery team | Engineers, QA, designers, stakeholders |
-| Product analyst | Analysing product data to support decisions | Product managers, engineers, data team |
+- **Product manager:** builds hypotheses, improves how the product functions and runs tests.
+- **Product owner:** the "CEO of the product", a 360-degree specialist or general manager.
+- **Product analyst:** studies data and user behaviour, and writes research reports.
 
 **My choice: product manager.** My company has product managers, so this is the path I am choosing. In the future I might move into product owner, which as I understand it has more responsibility.
 
