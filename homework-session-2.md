@@ -3,7 +3,7 @@
 **Vlad** · Customer support, iGaming
 
 - [Option A: job posts](#option-a-what-pm-job-posts-ask-for)
-- [Option B: product story](#story-1-sports-bonus-not-credited-automatically) (1 of 3)
+- [Option B: product story](#story-1-sports-bonus-not-credited-automatically) (2 of 3)
 
 ## Option A: what PM job posts ask for
 
@@ -80,3 +80,19 @@ Target, for illustration only: failure rate from about 10% to under 1%. The real
 - Which bonus or bonuses are affected?
 - Is the 10% a share of players or of deposits?
 - When did it start?
+
+## Story 2: Bonus cards do not show the value of each spin
+
+### Problem
+
+A bonus card shows the number of spins, for example 125, but not what each spin is worth. Players cannot tell what they received or whether it is working.
+
+### Action
+
+**What I propose:** show the value on the bonus itself, for example:
+
+> 125 spins at €0.10 each, total €12.50, valid on [named games], expires [date], wagering [x]x.
+
+### Result
+
+Not measured yet.
