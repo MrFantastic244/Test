@@ -1,0 +1,80 @@
+notes.md
+Product Case 1: Sports Bonus Not Credited Automatically
+
+1. Discovery: Finding and Validating the Problem
+
+Problem Observation
+
+I have noticed that the sports bonus doesn't always get credited automatically, even when the player has activated it before making a deposit.
+
+In some cases, players make a deposit, but the bonus isn't added to their account. They may then spend their deposited funds and only afterwards notice that the bonus was never credited.
+
+This leads to complaints, as players expect to receive the bonus they activated.
+
+Initial Findings
+
+Approximately 10% of players experience this issue.
+
+Based on initial observations, the issue appears to be related to the bonus itself rather than a specific payment method.
+
+Bonuses fail to credit even when players have activated them before depositing. The issue is not related to missing activation conditions.
+
+There has never been a known technical issue between the deposit and bonus systems.
+
+Initial Hypothesis
+
+There may be an issue with the configuration or automatic crediting process of a specific sports bonus, preventing eligible players from receiving it after depositing.
+
+The exact root cause has not yet been established.
+
+2. Delivery: Building the Solution
+
+The Product Manager coordinates the investigation and works with the product team to resolve the issue.
+
+Product Manager:
+
+Explains the problem and its impact on players.
+
+Defines priorities and expected results.
+
+Provides context and coordinates the team.
+
+Developers:
+
+Investigate the bonus crediting process.
+
+Identify and fix the underlying issue.
+
+QA:
+
+Tests different bonus configurations and deposit scenarios.
+
+Verifies that eligible bonuses are credited correctly.
+
+Designer:
+
+Reviews whether clearer bonus status information or notifications are needed.
+
+Expected Result
+
+Players who activate an eligible sports bonus before depositing receive it automatically after making a qualifying deposit.
+
+3. Outcomes: Measuring Success
+
+After releasing the fix, we measure whether the problem has improved.
+
+Key Metrics:
+
+Support tickets: Number of complaints related to missing sports bonuses.
+
+Example of Expected Results
+
+Illustrative figures:
+
+Before the fix: 10% bonus crediting failure.
+
+After the fix: 1% bonus crediting failure rate.
+
+This would indicate a significant reduction in bonus crediting failures.
+
+Results should also be monitored over time to ensure the improvement is sustained.
