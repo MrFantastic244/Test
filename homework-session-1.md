@@ -51,13 +51,10 @@
 
 **Result:** Fewer "what are my spins worth?" questions and fewer complaints. I do not have exact figures.
 
-### 3. No bonuses or cashback during a pending withdrawal
+### 3. Support agents cannot explain why bonuses are unavailable during a withdrawal
 
-**Problem:** Players with an active withdrawal cannot get loyalty bonuses or cashback. Without a clear reason, they may think we are simply refusing to help, which can lead to frustration, complaints, aggressive reactions or account closure requests. I have seen VIP managers explain this rule to players directly.
+**Problem:** While a withdrawal is pending, players cannot get loyalty bonuses or cashback. VIP managers explain this reason directly, but support agents do not give it, so players may feel we are simply refusing to help. This can lead to frustration, complaints, aggressive reactions or account closure requests.
 
-**Action:** I propose one of two changes:
-
-- **Safer first step:** support agents give a clear explanation, for example: "We can't add loyalty bonuses or cashback while a withdrawal is pending."
-- **Alternative, needs a compliance check:** allow bonuses and cashback during withdrawals. The risk is that players cancel the withdrawal and gamble the money.
+**Action:** I propose letting support agents give the same clear explanation: "We can't add loyalty bonuses or cashback while a withdrawal is pending." Another option is to allow bonuses and cashback during withdrawals, but this needs a compliance check, because players might cancel the withdrawal and gamble the money.
 
 **Result:** Not implemented or measured yet. Success would mean fewer complaints and account closure requests about this.
