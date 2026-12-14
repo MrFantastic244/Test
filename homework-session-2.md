@@ -1,6 +1,6 @@
 # Session 2 homework: product story (Option B)
 
-**Vlad** · L1 customer support, iGaming · Status: 1 of 3 stories, the other two to follow
+**Vlad** · Customer support, iGaming · Status: 1 of 3 stories, the other two to follow
 
 ## Story 1: Sports bonus not credited automatically
 
