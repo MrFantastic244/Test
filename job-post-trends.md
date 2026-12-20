@@ -27,11 +27,16 @@ Only items that appear in 2 or more posts are listed. The number in brackets is 
 - Most posts ask for 1–3+ years of iGaming PM experience.
 - Exception: King Group (Junior PM) accepts 6+ months as Junior PM, BA, Project Manager or a related role, in any field.
 
-## Next steps
+## What the job looks like day to day
 
-- [ ] Learn ARPU, LTV, Reg2FTD and AvgDep, and calculate one with SQL
-- [ ] Match each of the top 5 soft skills to a real work story
-- [ ] Write acceptance criteria for a casino withdrawal story
+- Collect problems and requests from CRM, payments, support, casino ops and other teams
+- Turn them into clear tasks with rules that developers and QA can follow
+- Decide what the team builds first and explain why
+- Check product numbers (deposits, conversion, retention) and spot what changed
+- Test ideas with A/B tests before rolling them out to all players
+- Answer the team's questions during the sprint
+- Check finished work and decide whether it is ready to release
+- Report progress and results to managers and stakeholders
 
 ## Sources
 
