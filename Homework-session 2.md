@@ -39,11 +39,6 @@ Only items that appear in 2 or more posts are listed. The number in brackets is 
 5. Prioritization when requirements change (2)
 6. English, B1 or higher (2)
 
-## Experience required
-
-- Most posts ask for 1–3+ years of iGaming PM experience.
-- Exception: King Group (Junior PM) accepts 6+ months as Junior PM, BA, Project Manager or a related role, in any field.
-
 ## What the job looks like day to day
 
 - Collect problems and requests from CRM, payments, support, casino ops and other teams
