@@ -89,21 +89,6 @@ The only data I have is support chats where players mention a chargeback, their 
 
 **What chats can't show:** how many players actually filed a chargeback, or players who went straight to their bank without contacting support.
 
-### Method
-
-1. Collect 20–30 chats from the last 1–2 months that mention a chargeback, the bank or a dispute.
-2. Tag each chat with its trigger and whether it was preventable.
-3. Count them. The most common preventable trigger is the problem to solve.
-
-| Trigger | Chats | Preventable |
-|---|---|---|
-| Withdrawal delay | – | – |
-| Refund denied | – | – |
-| Bonus issue | – | – |
-| Doesn't recognize the charge | – | – |
-| Lost money, wants it back | – | – |
-| Other | – | – |
-
 ### Users to talk to
 
 Players who mention a chargeback or their bank in support chat. Question to ask: "What did you expect us to do before you thought about going to your bank?"
