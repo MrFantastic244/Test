@@ -83,3 +83,28 @@ New players read these before depositing. The more negative reviews and open com
 - **Users:** players who mention a chargeback or their bank in support chat.
 
 All numbers in this repo are anonymized. No player data and no company name.
+
+### Market analysis: public data
+
+Yes, this can be analyzed with public data. There's enough to compare the casino with the market.
+
+| What | What public sources say | Source |
+|---|---|---|
+| Chargeback rate | iGaming: about 2–4% of transactions. E-commerce: about 0.5–1% | [FinRate](https://thefinrate.com/?p=85038), [Blask](https://blask.com/blog/?p=2958) |
+| Friendly fraud | About 60–70% of iGaming chargebacks: the player disputes a real deposit after losing | [FinRate](https://thefinrate.com/?p=85038), [Blask](https://blask.com/blog/?p=2958) |
+| Cost | About $207 all-in for a $100 chargeback (fees, refund, staff time) | [FinRate](https://thefinrate.com/?p=85038) |
+| Card network limits | Visa: "excessive" at 1.5% (since April 2026). Mastercard: 1.5% with 100+ chargebacks a month | [Chargeflow](https://www.chargeflow.io/blog/chargeback-thresholds) |
+| Reason codes | "Service not rendered" about 15–25%, "credit not processed" about 10–20% | [Blask](https://blask.com/blog/?p=2958) |
+| Public complaints | Delayed payments are the #1 complaint. KYC and blocked accounts are also common | [Casino Guru Q1 2026](https://igamingfuture.com/casino-guru-reports-q1-2026-crc-results-nearly-5-3-million-returned-to-players/) |
+
+### What this means for the project
+
+- **The risk is real.** The typical iGaming rate (2–4%) is already above the 1.5% limit at Visa and Mastercard. If the limit is crossed, the casino pays fines and can lose its payment provider.
+- **Part of it is product-fixable.** "Service not rendered" and "credit not processed" are together about 25–45% of iGaming chargebacks. These look like players who didn't get their money or didn't understand what happened, and that's where a PM can help.
+- **Complaints match my image angle.** Public complaints are mostly about payments and withdrawals, the same pain that leads to chargebacks.
+
+### Limits of this data
+
+- Most of these figures come from companies that sell chargeback tools, so they may overstate the problem.
+- These are market averages. Without the casino's own numbers, I can't say whether it's better or worse than the market.
+- Next step: compare with the casino's real chargeback rate and reason codes from the payments team (anonymized, kept out of this repo).
