@@ -41,14 +41,12 @@ Only items that appear in 2 or more posts are listed. The number in brackets is 
 
 ## What the job looks like day to day
 
-- Collect problems and requests from CRM, payments, support, casino ops and other teams
+- Collect problems and requests from casino ops, CRM and other teams
 - Turn them into clear tasks with rules that developers and QA can follow
 - Decide what the team builds first and explain why
 - Check product numbers (deposits, conversion, retention) and spot what changed
 - Test ideas with A/B tests before rolling them out to all players
-- Answer the team's questions during the sprint
 - Check finished work and decide whether it is ready to release
-- Report progress and results to managers and stakeholders
 
 ## Project: Chargebacks
 
