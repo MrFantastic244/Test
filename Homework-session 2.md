@@ -57,54 +57,75 @@ Only items that appear in 2 or more posts are listed. The number in brackets is 
 
 ## Project: Chargebacks
 
-### Problem
+### Main problem
 
-Some players file a chargeback with their bank instead of asking support for a refund. Each chargeback costs the casino a fee and the disputed amount, and too many put its payment providers at risk.
+Players file chargebacks with their bank instead of solving the issue with the casino.
 
-### Impact on company image
+Every chargeback costs the casino money. Too many put its payment providers at risk. Players who end up there often complain in public too, which hurts the casino's image.
 
-Players who go through a chargeback, or who think their refund was unfair, often take it public:
+**Hypothesis:** many chargebacks start with a problem that support or the product could have prevented, like a delayed withdrawal, a denied refund or a rule the player didn't understand.
 
-- Bad reviews on review sites (Trustpilot and similar)
-- Complaints on casino forums and complaint sites (AskGamblers, Casino.guru and similar)
-- Posts and comments on social media
+### Why it matters
 
-New players read these before depositing. The more negative reviews and open complaints there are, the fewer people trust the casino. That means fewer sign-ups and first deposits, and higher costs to win players over.
+| Impact | What happens |
+|---|---|
+| Money | The casino loses the deposit, plus a fee for each chargeback. Market estimate: about $207 all-in for a $100 chargeback |
+| Payment risk | Visa and Mastercard penalize merchants above a 1.5% chargeback rate. The typical iGaming rate is 2–4%. Fines, or losing a payment provider, mean players can't deposit |
+| Image | Angry players write bad reviews and file complaints on forums and complaint sites (Trustpilot, AskGamblers, Casino.guru). New players read these before signing up |
 
-### How to measure it
-
-- Average rating on review sites, month by month
-- Number of new public complaints per month that mention refunds or chargebacks
-- Share of those complaints that the casino answered and resolved
-
-### Data and users
-
-- **Data:** chargeback counts and reasons, which I'm asking the payments team for. Public reviews and complaints, which anyone can read.
-- **Users:** players who mention a chargeback or their bank in support chat.
-
-All numbers in this repo are anonymized. No player data and no company name.
-
-### Market analysis: public data
-
-Yes, this can be analyzed with public data. There's enough to compare the casino with the market.
+### Market data (public)
 
 | What | What public sources say | Source |
 |---|---|---|
-| Chargeback rate | iGaming: about 2–4% of transactions. E-commerce: about 0.5–1% | [FinRate](https://thefinrate.com/?p=85038), [Blask](https://blask.com/blog/?p=2958) |
+| Chargeback rate | iGaming about 2–4% of transactions, e-commerce about 0.5–1% | [FinRate](https://thefinrate.com/?p=85038), [Blask](https://blask.com/blog/?p=2958) |
 | Friendly fraud | About 60–70% of iGaming chargebacks: the player disputes a real deposit after losing | [FinRate](https://thefinrate.com/?p=85038), [Blask](https://blask.com/blog/?p=2958) |
-| Cost | About $207 all-in for a $100 chargeback (fees, refund, staff time) | [FinRate](https://thefinrate.com/?p=85038) |
-| Card network limits | Visa: "excessive" at 1.5% (since April 2026). Mastercard: 1.5% with 100+ chargebacks a month | [Chargeflow](https://www.chargeflow.io/blog/chargeback-thresholds) |
+| Cost | About $207 all-in for a $100 chargeback | [FinRate](https://thefinrate.com/?p=85038) |
+| Card network limits | Visa: excessive at 1.5% (since April 2026). Mastercard: 1.5% with 100+ chargebacks a month | [Chargeflow](https://www.chargeflow.io/blog/chargeback-thresholds) |
 | Reason codes | "Service not rendered" about 15–25%, "credit not processed" about 10–20% | [Blask](https://blask.com/blog/?p=2958) |
 | Public complaints | Delayed payments are the #1 complaint. KYC and blocked accounts are also common | [Casino Guru Q1 2026](https://igamingfuture.com/casino-guru-reports-q1-2026-crc-results-nearly-5-3-million-returned-to-players/) |
 
-### What this means for the project
+**What it shows:** "service not rendered" and "credit not processed" together are about 25–45% of iGaming chargebacks. Those players didn't get their money or didn't understand what happened, and that part is product-fixable.
 
-- **The risk is real.** The typical iGaming rate (2–4%) is already above the 1.5% limit at Visa and Mastercard. If the limit is crossed, the casino pays fines and can lose its payment provider.
-- **Part of it is product-fixable.** "Service not rendered" and "credit not processed" are together about 25–45% of iGaming chargebacks. These look like players who didn't get their money or didn't understand what happened, and that's where a PM can help.
-- **Complaints match my image angle.** Public complaints are mostly about payments and withdrawals, the same pain that leads to chargebacks.
+**Limit:** most of these figures come from companies that sell chargeback tools, so they may overstate the problem.
 
-### Limits of this data
+### My data: support chats
 
-- Most of these figures come from companies that sell chargeback tools, so they may overstate the problem.
-- These are market averages. Without the casino's own numbers, I can't say whether it's better or worse than the market.
-- Next step: compare with the casino's real chargeback rate and reason codes from the payments team (anonymized, kept out of this repo).
+The only data I have is support chats where players mention a chargeback, their bank or a dispute.
+
+**What chats can show:** why players threaten a chargeback, what happened just before, and whether we could have prevented it.
+
+**What chats can't show:** how many players actually filed a chargeback, or players who went straight to their bank without contacting support.
+
+### Method
+
+1. Collect 20–30 chats from the last 1–2 months that mention a chargeback, the bank or a dispute.
+2. Tag each chat with its trigger and whether it was preventable.
+3. Count them. The most common preventable trigger is the problem to solve.
+
+| Trigger | Chats | Preventable |
+|---|---|---|
+| Withdrawal delay | – | – |
+| Refund denied | – | – |
+| Bonus issue | – | – |
+| Doesn't recognize the charge | – | – |
+| Lost money, wants it back | – | – |
+| Other | – | – |
+
+### Users to talk to
+
+Players who mention a chargeback or their bank in support chat. Question to ask: "What did you expect us to do before you thought about going to your bank?"
+
+### Public complaints
+
+Read 30 public complaints about the casino on review and complaint sites. Tag each one by cause (withdrawal, refund, chargeback, bonus, KYC, other) to check whether payment problems are a large share.
+
+### Next steps
+
+- [ ] Tag 20–30 support chats and fill in the table
+- [ ] Tag 30 public complaints by cause
+- [ ] Ask the payments team for the chargeback rate and top reason codes (anonymized)
+- [ ] Write the final problem statement, based on the most common preventable trigger
+
+### Data rules
+
+Only counts and percentages go in this repo. No player names, IDs, amounts, chat quotes or company name.
