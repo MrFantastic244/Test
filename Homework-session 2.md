@@ -38,6 +38,35 @@ Only items that appear in 2 or more posts are listed. The number in brackets is 
 - Check finished work and decide whether it is ready to release
 - Report progress and results to managers and stakeholders
 
+## Project: Chargebacks
+
+### Problem
+
+Some players file a chargeback with their bank instead of asking support for a refund. Each chargeback costs the casino a fee and the disputed amount, and too many put its payment providers at risk.
+
+### Impact on company image
+
+Players who go through a chargeback, or who think their refund was unfair, often take it public:
+
+- Bad reviews on review sites (Trustpilot and similar)
+- Complaints on casino forums and complaint sites (AskGamblers, Casino.guru and similar)
+- Posts and comments on social media
+
+New players read these before depositing. The more negative reviews and open complaints there are, the fewer people trust the casino. That means fewer sign-ups and first deposits, and higher costs to win players over.
+
+### How to measure it
+
+- Average rating on review sites, month by month
+- Number of new public complaints per month that mention refunds or chargebacks
+- Share of those complaints that the casino answered and resolved
+
+### Data and users
+
+- **Data:** chargeback counts and reasons, which I'm asking the payments team for. Public reviews and complaints, which anyone can read.
+- **Users:** players who mention a chargeback or their bank in support chat.
+
+All numbers in this repo are anonymized. No player data and no company name.
+
 ## Sources
 
 - [Cosmolot – Product Manager Casino and CMS](https://freehire.me/jobs/product-manager-casino-and-cms-cosmolot-obqwfrkq)
