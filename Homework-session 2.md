@@ -48,6 +48,13 @@ Only items that appear in 2 or more posts are listed. The number in brackets is 
 - Test ideas with A/B tests before rolling them out to all players
 - Check finished work and decide whether it is ready to release
 
+## Which kind of PM I lean towards
+
+I lean towards **general manager**, for two reasons:
+
+1. **It fits iGaming.** The PM posts I checked ask for owning the product from idea to release, working with many teams and stakeholders, and setting priorities. Those are general manager skills.
+2. **I want to see the whole picture (360°).** I want to know how every part works: building a product from scratch, improving it, hiring, sales, and building custom tools like a CRM. Knowing how other departments work will help me guide the team and make decisions that work for everyone.
+
 ## Project: Chargebacks
 
 ### Main problem
