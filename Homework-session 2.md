@@ -110,17 +110,6 @@ The only data I have is support chats where players mention a chargeback, their 
 
 Players who mention a chargeback or their bank in support chat. Question to ask: "What did you expect us to do before you thought about going to your bank?"
 
-### Public complaints
-
-Read 30 public complaints about the casino on review and complaint sites. Tag each one by cause (withdrawal, refund, chargeback, bonus, KYC, other) to check whether payment problems are a large share.
-
-### Next steps
-
-- [ ] Tag 20–30 support chats and fill in the table
-- [ ] Tag 30 public complaints by cause
-- [ ] Ask the payments team for the chargeback rate and top reason codes (anonymized)
-- [ ] Write the final problem statement, based on the most common preventable trigger
-
 ### Data rules
 
 Only counts and percentages go in this repo. No player names, IDs, amounts, chat quotes or company name.
